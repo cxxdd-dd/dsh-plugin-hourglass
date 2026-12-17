@@ -1,0 +1,10 @@
+# Dependencies and local test artifacts
+node_modules/
+coverage/
+*.log
+
+# Editor and operating-system metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

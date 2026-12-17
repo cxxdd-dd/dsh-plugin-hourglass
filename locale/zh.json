@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "错峰闸门 Hourglass",
+    "description": "依据 DeepSeek 官方峰谷时段，在模型调用前自动等待；支持强制放行与全局手动暂停。",
+    "detail": "docs/DETAIL.md"
+  }
+}

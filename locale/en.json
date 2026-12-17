@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Hourglass · off-peak gate",
+    "description": "Parks model steps during DeepSeek peak hours and resumes at the next valley, with force-allow and global pause controls.",
+    "detail": "docs/DETAIL.md"
+  }
+}
